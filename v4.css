@@ -340,3 +340,4 @@ footer .f-text>.tl{margin-top:26px}footer nav{margin-top:38px}
 @media(min-width:1401px){.krev .zivy{height:50%}.miska .zivy{height:calc(100% + 10px);right:2px}}
 @media(max-width:380px){.hlava .obal{gap:8px}.hlava .tl{padding-left:13px;gap:8px}.hlava .menu{gap:7px;font-size:14px}.uvod-psa .tl{padding-left:18px;gap:10px;font-size:15.500px}}
 @media(max-width:860px){.uvod-psa .tl.bile{background:var(--fi);color:#fff}.uvod-psa .tl.bile .zn{background:#FFC24B;color:#1E0F38}.uvod-psa .tl.bile:hover{background:var(--fi2)}}
+.pes:is(.zl,.or) .d2{color:#fff}
