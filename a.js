@@ -23,7 +23,3 @@ $$('input[name=barva]').forEach(r=>r.addEventListener('change',()=>{
 const h=$('.hlaska');let t;
 const rekni=x=>{h.hidden=false;h.textContent=x;clearTimeout(t);t=setTimeout(()=>h.hidden=true,4000)};
 $('[data-objednat]').addEventListener('click',()=>rekni('Tohle je návrh webu. Objednávka se napojí sem.'));
-$('[data-kopie]').addEventListener('click',async e=>{
-  try{await navigator.clipboard.writeText(e.currentTarget.dataset.kopie);rekni('Číslo účtu je zkopírované.')}
-  catch{rekni('Kopírování nejde, označte číslo účtu ručně.')}
-});
