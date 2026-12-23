@@ -38,10 +38,20 @@ $$('input[name=barva]').forEach(r=>r.addEventListener('change',()=>{
   $$('[data-plys]').forEach(i=>{i.hidden=i.dataset.plys!==r.value;i.classList.toggle('vyskok',!i.hidden)});
 }));
 let ks=1;
+const soucet=()=>{const c=$('input[name=castka]:checked').value;$('.scena').dataset.castka=c;$('[data-cena]').textContent=(c*ks).toLocaleString('cs-CZ')+'\u00a0Kč'};
+$$('input[name=castka]').forEach(r=>r.addEventListener('change',soucet));
+if($('.scena'))soucet();
 $$('[data-ks]').forEach(b=>b.addEventListener('click',()=>{
   ks=Math.min(10,Math.max(1,ks+ +b.dataset.ks));$('[data-pocet]').textContent=ks;
   $('[data-ks="-1"]').disabled=ks===1;$('[data-ks="1"]').disabled=ks===10;
-  $('[data-cena]').textContent=(299*ks).toLocaleString('cs-CZ')+'\u00a0Kč';
+  soucet();
+}));
+// na co peníze půjdou: řádek přepne psa, barvu i částku
+const nak=$('[data-nakup]');
+if(nak)$$('[data-co]',nak).forEach(b=>b.addEventListener('click',()=>{
+  $$('[data-co]',nak).forEach(x=>{const j=x===b;x.setAttribute('aria-expanded',j);$('#'+x.getAttribute('aria-controls')).hidden=!j});
+  $$('[data-sc]',nak).forEach(x=>{x.hidden=x.dataset.sc!==b.dataset.co;$('img',x).classList.toggle('vyskok',!x.hidden)});
+  nak.className='nakup '+b.dataset.b;
 }));
 // objednávka v návrhu zatím není napojená
 const ob=$('[data-objednat]');
