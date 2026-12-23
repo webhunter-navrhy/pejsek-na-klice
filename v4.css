@@ -415,3 +415,5 @@ footer .f-text>.tl{margin-top:26px}footer nav{margin-top:38px}
 .komu{margin-top:56px;padding:84px 0 100px}.komu ul{display:flex;overflow-x:auto;gap:12px;margin-inline:-18px;padding-inline:18px;scroll-snap-type:x mandatory;scroll-padding-inline:18px;scrollbar-width:none;align-items:flex-start}.komu li{flex:0 0 62%;scroll-snap-align:start}.komu li:nth-child(2) img{aspect-ratio:3/4.700}}
 @media(max-width:640px){.k-text .cena>b{order:-1;width:100%}.k-text .cena{gap:12px}.k-rada{gap:18px 16px}.scena[data-castka="299"] .zivy{height:88%}.scena[data-castka="299"] .plys{height:58%;right:4%}}
 @media(max-width:640px){.teplo .obal{display:grid;grid-template-columns:1fr 1fr;gap:20px 14px}.te-text,.te-2{grid-column:1/-1;grid-row:auto}.te-1{grid-column:1;grid-row:3}.te-3{grid-column:2;grid-row:3}.te-1,.te-3{width:auto;margin:0}.te-1 img,.te-3 img{width:100%;aspect-ratio:3/4;object-fit:cover}}
+@media(min-width:641px) and (max-width:860px){.ruka .kr{left:auto;right:36px;top:30px}.potreby :is(.miska,.bouda)>p:not(.kolik){max-width:8.6em}}
+.r-text p{text-wrap:balance}
